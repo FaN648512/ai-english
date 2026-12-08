@@ -1,9 +1,9 @@
 {
   "meta": {
     "currentRound": 5,
-    "lastPushAt": "2026-12-07T03:26:23.595Z",
-    "lastPushDate": "2026-12-07",
-    "totalPushes": 21,
+    "lastPushAt": "2026-12-08T07:40:05.863Z",
+    "lastPushDate": "2026-12-08",
+    "totalPushes": 22,
     "createdAt": "2026-10-21T03:32:21.001Z"
   },
   "settings": {
@@ -380,9 +380,9 @@
       "translationStatus": "disabled",
       "translationError": "",
       "createdAt": "2026-11-12T06:32:25.761Z",
-      "lastRound": 4,
-      "pushCount": 2,
-      "lastPushedAt": "2026-11-26T04:08:38.970Z",
+      "lastRound": 5,
+      "pushCount": 3,
+      "lastPushedAt": "2026-12-08T07:40:05.863Z",
       "source": "upload"
     },
     {
@@ -397,9 +397,9 @@
       "translationStatus": "disabled",
       "translationError": "",
       "createdAt": "2026-11-12T06:32:25.761Z",
-      "lastRound": 4,
-      "pushCount": 2,
-      "lastPushedAt": "2026-11-26T04:08:38.970Z",
+      "lastRound": 5,
+      "pushCount": 3,
+      "lastPushedAt": "2026-12-08T07:40:05.863Z",
       "source": "upload"
     },
     {
@@ -414,9 +414,9 @@
       "translationStatus": "disabled",
       "translationError": "",
       "createdAt": "2026-11-12T06:32:25.761Z",
-      "lastRound": 4,
-      "pushCount": 2,
-      "lastPushedAt": "2026-11-27T04:14:07.582Z",
+      "lastRound": 5,
+      "pushCount": 3,
+      "lastPushedAt": "2026-12-08T07:40:05.863Z",
       "source": "upload"
     },
     {
@@ -431,9 +431,9 @@
       "translationStatus": "disabled",
       "translationError": "",
       "createdAt": "2026-11-12T06:32:25.761Z",
-      "lastRound": 4,
-      "pushCount": 2,
-      "lastPushedAt": "2026-11-27T04:14:07.582Z",
+      "lastRound": 5,
+      "pushCount": 3,
+      "lastPushedAt": "2026-12-08T07:40:05.863Z",
       "source": "upload"
     },
     {
@@ -448,9 +448,9 @@
       "translationStatus": "disabled",
       "translationError": "",
       "createdAt": "2026-11-12T06:32:25.761Z",
-      "lastRound": 4,
-      "pushCount": 2,
-      "lastPushedAt": "2026-11-27T04:14:07.582Z",
+      "lastRound": 5,
+      "pushCount": 3,
+      "lastPushedAt": "2026-12-08T07:40:05.863Z",
       "source": "upload"
     },
     {
